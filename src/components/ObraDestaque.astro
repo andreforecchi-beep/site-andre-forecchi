@@ -12,6 +12,7 @@ const { obra, escuro = false } = Astro.props;
         <img class="od__logo" src={obra.logo} alt={obra.titulo} loading="lazy" />
       ) : null}
       <h2 class:list={['titulo-secao', obra.logo && 'sr-only']}><span class:list={['pilula', escuro && 'pilula--ouro']}>{obra.titulo}</span></h2>
+      {obra.premios && obra.premios.map((pr) => <img class="od__premio" src={pr.src} alt={pr.legenda ?? 'Prêmio'} title={pr.legenda} loading="lazy" />)}
       <p>{obra.texto[0]}</p>
       {obra.destaques && (
         <ul class="etiquetas mb-2">{obra.destaques.slice(0, 3).map((d) => <li>{d}</li>)}</ul>
@@ -29,6 +30,7 @@ const { obra, escuro = false } = Astro.props;
 
 <style>
   .od__logo { max-height: 140px; width: auto; margin-bottom: 1rem; }
+  .od__premio { display: block; width: 100%; max-width: 420px; height: auto; border-radius: 10px; margin-bottom: 1.25rem; }
   .od__capa { aspect-ratio: 4 / 3; }
   .od__capa--inteira { aspect-ratio: 1; max-width: 520px; margin-inline: auto; }
 </style>

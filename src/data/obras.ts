@@ -52,6 +52,7 @@ export type Obra = {
   galeria?: Imagem[];
   ficha?: [string, string][];
   destaques?: string[];
+  premios?: Imagem[]; // selos/laurels de prêmios e seleções
   videos?: Video[];
   links?: { rotulo: string; url: string }[];
   destaque?: boolean; // aparece na Home
@@ -238,6 +239,8 @@ export const obras: Obra[] = [
       ['Personagens', 'André Forecchi e Davi Forecchi'],
       ['Acessibilidade', 'Filmes que Voam (legenda, audiodescrição e Libras)'],
     ],
+    destaques: ['Melhor Filme Sul-Americano (Júri Técnico), Pantanal Film Fest 2026'],
+    premios: [{ src: '/img/audiovisual/nos-de-nos-dois-premio-pantanal-2026.webp', legenda: 'Melhor Filme Sul-Americano, Júri Técnico. Pantanal Film Fest, Prêmio Guadakan de Cinema 2026' }],
     videos: [{ titulo: 'Trailer oficial', youtube: 'tYiOCxyH3nQ' }],
     capa: { src: '/img/audiovisual/nos-de-nos-dois-frame-2.webp', legenda: 'Frame do filme' },
     galeria: [

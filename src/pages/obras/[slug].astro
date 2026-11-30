@@ -41,6 +41,7 @@ const meta = [
         )}
       </div>
       <aside>
+        {obra.premios && obra.premios.map((pr) => <img class="obra__premio" src={pr.src} alt={pr.legenda ?? 'Prêmio'} title={pr.legenda} />)}
         {obra.logo && <img class="obra__logo" src={obra.logo} alt={`Marca de ${obra.titulo}`} />}
         <dl class="ficha obra__meta">
           {meta.map(([k, v]) => (<><dt>{k}</dt><dd>{v}</dd></>))}
@@ -103,6 +104,7 @@ const meta = [
   .h3 { font-size: 1.2rem; }
   .obra__topo { align-items: start; }
   .obra__logo { max-width: 260px; max-height: 200px; width: auto; margin-bottom: 1.5rem; }
+  .obra__premio { display: block; width: 100%; max-width: 360px; height: auto; border-radius: 10px; margin-bottom: 1.5rem; }
   .obra__meta { background: var(--papel); border: 2px solid var(--preto); border-radius: var(--raio); padding: 1.25rem; grid-template-columns: auto 1fr; }
   .obra__foto { max-height: 640px; object-fit: contain; background: rgba(0,0,0,0.06); }
   .video-unico { max-width: 900px; }
