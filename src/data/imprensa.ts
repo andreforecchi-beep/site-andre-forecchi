@@ -69,6 +69,8 @@ export const registros = [
 
 // Recortes de jornais e sites (imagens do portfólio).
 export const recortes = [
+  '/img/imprensa/festival-inverno-dm-programacao.webp',
+  '/img/imprensa/festival-inverno-dm-show.webp',
   '/img/imprensa/nos-de-nos-dois-secult-2026.webp',
   '/img/imprensa/nos-de-nos-dois-imirante-2026.webp',
   '/img/imprensa/nos-de-nos-dois-vixfeed-2026.webp',
