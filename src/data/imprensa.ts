@@ -71,8 +71,8 @@ export const registros = [
 export const recortes = [
   '/img/imprensa/festival-inverno-dm-programacao.webp',
   '/img/imprensa/festival-inverno-dm-show.webp',
-  '/img/imprensa/nos-de-nos-dois-secult-2026.webp',
-  '/img/imprensa/nos-de-nos-dois-imirante-2026.webp',
+  '/img/imprensa/nos-de-nos-dois-secult-2026-zoom.webp',
+  '/img/imprensa/nos-de-nos-dois-imirante-2026-zoom.webp',
   '/img/imprensa/nos-de-nos-dois-vixfeed-2026.webp',
   '/img/imprensa/nos-de-nos-dois-cult7-2026.webp',
   '/img/imprensa/p28_790.webp',
