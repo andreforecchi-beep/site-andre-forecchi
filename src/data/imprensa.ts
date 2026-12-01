@@ -12,30 +12,6 @@ export type Materia = {
 
 export const materias: Materia[] = [
   {
-    veiculo: 'VIXFeed Notícias (Instagram)',
-    data: 'Novembro de 2026',
-    titulo: '"Nós de Nós Dois" vence Melhor Filme Sul-Americano no Prêmio Guadakan de Cinema 2026',
-    url: 'https://www.instagram.com/p/DgIX8nKSHg6/',
-  },
-  {
-    veiculo: 'Cult7 Arte (Instagram)',
-    data: 'Novembro de 2026',
-    titulo: '"Nós de Nós Dois" conquista prêmio de Melhor Filme Sul-Americano no Pantanal Film Fest 2026',
-    url: 'https://www.instagram.com/p/DgDQPefslWV/',
-  },
-  {
-    veiculo: 'SECULT/ES (site do Governo do Espírito Santo)',
-    data: 'Novembro de 2026',
-    titulo: 'Documentário capixaba é eleito Melhor Filme Sul-Americano no Pantanal Film Fest',
-    url: 'https://secult.es.gov.br/documentario-capixaba-e-eleito-melhor-filme-sul-americano-no-pantanal-film-fest',
-  },
-  {
-    veiculo: 'Imirante (São Luís, MA)',
-    data: 'Novembro de 2026',
-    titulo: 'Filme maranhense conquista prêmio internacional com documentário "Nós de Nós Dois"',
-    url: 'https://imirante.com/entretenimento/sao-luis/2026/11/23/filme-maranhense-leva-premio-internacional-festival',
-  },
-  {
     veiculo: 'TVE Revista (TVE Espírito Santo)',
     data: 'Novembro de 2025',
     titulo: 'Matéria dedicada ao homem-banda, na divulgação de "Homem-Banda, a Formação"',
@@ -93,6 +69,10 @@ export const registros = [
 
 // Recortes de jornais e sites (imagens do portfólio).
 export const recortes = [
+  '/img/imprensa/nos-de-nos-dois-secult-2026.webp',
+  '/img/imprensa/nos-de-nos-dois-imirante-2026.webp',
+  '/img/imprensa/nos-de-nos-dois-vixfeed-2026.webp',
+  '/img/imprensa/nos-de-nos-dois-cult7-2026.webp',
   '/img/imprensa/p28_790.webp',
   '/img/imprensa/p28_792.webp',
   '/img/imprensa/p28_794.webp',
